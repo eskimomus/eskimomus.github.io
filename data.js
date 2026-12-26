@@ -91,7 +91,7 @@ const PROJECTS = [
     "image": "./previews/untorra.webp",
     "mask": 4,
     "paragraphs": [
-      "untorra is a tranquilly eerie soundtrack for a nineties-inspired point-and-click puzzle game.\ndeveloped, composed and written by Matt Swan and for the first time ever available on CDs via EmpyreanRecords.\nthe game itself is currently available only on physical media but will get released online in a couple of months."
+      "Untorra is a Myst inspired point-and-click puzzle game, created as a follow up for my album \"Untorra\".\nExplore a surreal world filled with mysterious biomechanical structures left behind by an unknown civilization. Find a way out of Untorra or dissolve into its sands.\nThe OST is available on CDs via EmpyreanRecords"
     ],
     "links": [
       {
@@ -101,6 +101,10 @@ const PROJECTS = [
       {
         "label": "buy CD",
         "href": "https://empyrean-records.myshopify.com/products/emp08-matt-swan-untorra?variant=58441317876056&fbclid=PAVERFWAUP-01wZG9mAmZkaWQWUOJ1nD-ZMF8bUdVJL1m4505smNTyAGV4dG4DYWVtAjEwAHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp5m0VqzVoXrEwh6ff7j49Ht8EsjI4x8pQBNlyHNNkAdX3AuaTs4gkC5QjZdr_aem_-3HFpAclP3xkbL9aanGAGw"
+      },
+      {
+        "label": "play on Steam for free",
+        "href": "https://store.steampowered.com/app/5515410/Untorra/"
       }
     ]
   },
